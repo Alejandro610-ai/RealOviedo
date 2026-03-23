@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Real Oviedo | El Orgullo del Norte</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary": "#ffffff",
+              "on-primary-container": "#96beff",
+              "tertiary-container": "#cca830",
+              "on-error-container": "#93000a",
+              "outline-variant": "#c2c6d2",
+              "primary-fixed": "#d5e3ff",
+              "tertiary": "#735c00",
+              "on-tertiary-fixed": "#241a00",
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#e7e8e9",
+              "on-background": "#191c1d",
+              "surface-container-low": "#f3f4f5",
+              "on-primary-fixed": "#001c3b",
+              "error": "#ba1a1a",
+              "primary-container": "#004c91",
+              "on-secondary-container": "#626567",
+              "on-surface-variant": "#424751",
+              "surface-bright": "#f8f9fa",
+              "on-error": "#ffffff",
+              "surface-container-highest": "#e1e3e4",
+              "surface-variant": "#e1e3e4",
+              "background": "#f8f9fa",
+              "outline": "#727782",
+              "tertiary-fixed-dim": "#e9c349",
+              "secondary-fixed-dim": "#c5c6ca",
+              "inverse-on-surface": "#f0f1f2",
+              "on-primary": "#ffffff",
+              "on-tertiary-container": "#4f3e00",
+              "secondary-container": "#e1e2e6",
+              "on-tertiary-fixed-variant": "#574500",
+              "primary": "#003569",
+              "surface-dim": "#d9dadb",
+              "inverse-surface": "#2e3132",
+              "secondary": "#5c5f61",
+              "on-surface": "#191c1d",
+              "secondary-fixed": "#e1e2e6",
+              "error-container": "#ffdad6",
+              "surface-tint": "#255fa5",
+              "surface": "#f8f9fa",
+              "on-secondary-fixed": "#191c1e",
+              "surface-container": "#edeeef",
+              "primary-fixed-dim": "#a7c8ff",
+              "tertiary-fixed": "#ffe088",
+              "on-primary-fixed-variant": "#004788",
+              "inverse-primary": "#a7c8ff",
+              "on-secondary-fixed-variant": "#44474a",
+              "surface-container-lowest": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(0, 53, 105, 0.9) 0%, rgba(0, 76, 145, 0.6) 100%);
+        }
+        .editorial-img {
+            filter: contrast(1.05) saturate(0.9);
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm">
+<nav class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black text-blue-900 dark:text-blue-50 font-headline tracking-tight uppercase">
+                Real Oviedo
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-headline font-bold tracking-tight uppercase text-blue-900 dark:text-blue-400 border-b-2 border-amber-500 pb-1" href="#">Inicio</a>
+<a class="font-headline font-bold tracking-tight uppercase text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 transition-colors duration-300" href="#">Historia</a>
+<a class="font-headline font-bold tracking-tight uppercase text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 transition-colors duration-300" href="#">Jugadores</a>
+<a class="font-headline font-bold tracking-tight uppercase text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 transition-colors duration-300" href="#">Estadio</a>
+<a class="font-headline font-bold tracking-tight uppercase text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 transition-colors duration-300" href="#">Tienda</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-blue-900 scale-95 active:scale-100 transition-transform">search</button>
+<button class="material-symbols-outlined text-blue-900 scale-95 active:scale-100 transition-transform">shopping_cart</button>
+</div>
+</nav>
+</header>
+<main class="pt-16">
+<!-- Hero Section -->
+<section class="relative h-[870px] w-full flex items-center overflow-hidden">
+<div class="absolute inset-0 bg-primary z-0">
+<img class="w-full h-full object-cover mix-blend-overlay opacity-80 editorial-img" data-alt="Epic cinematic wide shot of Carlos Tartiere football stadium filled with passionate Real Oviedo fans waving blue flags" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACQWCqm0F4dIm9ByOIj3Iz8vIxHuJbep4uxEYkCr9CWDnmzW6DzL5InSiEciC0b-e4kI8P3G6I2rpArke3m3HbDf05PyVHrNW94TnVAgIKx3Wb5UcMt2Z2Lp1Kmvi8sIokY0sGpvDxMip_9YYjxrucSLygH9y7Kzl5J8t_KcUWaaj9ohQTbS-J5GDYEYnt_ohmeDjTIntIEWaaX1o0W74ppezjn3Sph9G8HHbCvafYcmCoZP9OLhhwtuhtt-4F2Sz0XoulNYkiiCE"/>
+</div>
+<div class="absolute inset-0 hero-gradient z-10"></div>
+<div class="relative z-20 max-w-screen-2xl mx-auto px-8 w-full">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 bg-tertiary text-on-tertiary font-headline font-bold text-xs uppercase tracking-widest mb-6 rounded-sm">
+                        Desde 1926
+                    </span>
+<h1 class="font-headline text-6xl md:text-8xl font-extrabold text-white leading-tight mb-8 -ml-1">
+                        Real Oviedo: <br/>
+<span class="text-tertiary-fixed">El Orgullo del Norte</span>
+</h1>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-4 bg-primary text-on-primary font-bold rounded-lg shadow-xl hover:bg-primary-container transition-all flex items-center gap-2 group">
+                            Descubre Nuestra Historia
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="px-8 py-4 border-2 border-white/20 text-white font-bold rounded-lg backdrop-blur-sm hover:bg-white/10 transition-all">
+                            Ver Plantilla
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Match Ticker & Next Match -->
+<section class="relative -mt-20 z-30 px-8 max-w-screen-2xl mx-auto">
+<div class="bg-surface-container-lowest rounded-xl shadow-2xl p-1 grid grid-cols-1 lg:grid-cols-12 overflow-hidden border border-outline-variant/10">
+<!-- Next Match Focus -->
+<div class="lg:col-span-8 p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8 bg-surface-container-low">
+<div class="flex items-center gap-12">
+<div class="text-center">
+<img alt="Real Oviedo club crest" class="w-24 h-24 object-contain mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNQQnIME1UUnWJFu--JDTyURt4xjwwgcrYIpeb8RE841KmL38izMFA13e1ZKv3LGx4Dj54iYrZQB5fi32Z1iPvwjbFipyH4jk3g1pcXp1SjNabsaHEV73JFB3iOeuwH_j-8YUmi78UEqVCB1zC16fAqJkEjKF0zSbcBZrsXXWE1mfHP4uHeAZ2cgpmFxmT4Y7B1juTZFpbr0UOKYrmMN8kLOBWZKY8jcFiJcKJwHWKDm0NVh_DdNcpWqG9JWFvKNLhxDiDPyRQJdg"/>
+<p class="font-headline font-bold text-primary">REAL OVIEDO</p>
+</div>
+<div class="text-center">
+<span class="font-headline text-4xl font-black text-outline-variant">VS</span>
+<p class="text-label-md text-secondary mt-2">12 OCT | 18:30</p>
+</div>
+<div class="text-center">
+<img alt="Racing Santander crest" class="w-24 h-24 object-contain mb-4 opacity-40 grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpKra8j1J_yXxMewsnAWDMFQNni7Uo_R_8PNDCJ2fvotwENlTQgI1DU5IZDyhDTn74OKS-GR_V9KcNqTHRDVdf4YBg3BmzM3GlI4azJWHYKVSnl1y5-7Tuxn7MaB2IYZECd6m3EbTz2kxhNi4ubZXQjRMI4z7fo7BhH-S0sVJ8wkUwJYxNTXS1QgjHbpoJgEVRB30A_vs0FORn_9683GAOBS2BKB11g0jLCRCDNZkgykvQPt8yXiHGtICxpmFJpwVPfAWppQviGU0"/>
+<p class="font-headline font-bold text-secondary">RACING CLUB</p>
+</div>
+</div>
+<div class="flex flex-col items-center md:items-end gap-4">
+<div class="text-right hidden md:block">
+<p class="text-xs font-bold text-tertiary uppercase tracking-tighter">Próxima Jornada</p>
+<h3 class="font-headline text-2xl font-extrabold text-primary">Estadio Carlos Tartiere</h3>
+</div>
+<button class="px-10 py-4 bg-primary text-on-primary font-bold rounded-lg shadow-lg hover:scale-105 transition-transform w-full md:w-auto">
+                            Comprar Entradas
+                        </button>
+</div>
+</div>
+<!-- Stats / Quick Info -->
+<div class="lg:col-span-4 p-8 flex flex-col justify-center bg-primary text-white">
+<h4 class="font-headline font-bold text-tertiary-fixed mb-4">ESTADO DE FORMA</h4>
+<div class="space-y-6">
+<div class="flex justify-between items-end">
+<span class="text-sm opacity-80 uppercase font-bold">Posición Liga</span>
+<span class="text-4xl font-black">4º</span>
+</div>
+<div class="h-1 bg-white/10 w-full rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-fixed-dim w-[75%]"></div>
+</div>
+<div class="flex gap-2">
+<span class="w-8 h-8 rounded-full bg-green-500 flex items-center justify-center text-xs font-bold">V</span>
+<span class="w-8 h-8 rounded-full bg-green-500 flex items-center justify-center text-xs font-bold">V</span>
+<span class="w-8 h-8 rounded-full bg-amber-500 flex items-center justify-center text-xs font-bold">E</span>
+<span class="w-8 h-8 rounded-full bg-green-500 flex items-center justify-center text-xs font-bold">V</span>
+<span class="w-8 h-8 rounded-full bg-red-500 flex items-center justify-center text-xs font-bold">D</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Últimas Noticias Section -->
+<section class="py-24 px-8 max-w-screen-2xl mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<span class="text-tertiary font-bold text-sm tracking-widest uppercase mb-2 block">Actualidad Carbayona</span>
+<h2 class="font-headline text-5xl font-black text-primary">Últimas Noticias</h2>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all pb-2 border-b-2 border-primary/10" href="#">
+                    Ver todo el archivo <span class="material-symbols-outlined">chevron_right</span>
+</a>
+</div>
+<!-- Bento Grid News -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[700px]">
+<!-- Main News Feature -->
+<div class="md:col-span-7 relative group overflow-hidden rounded-xl bg-surface-container-low">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 editorial-img" data-alt="Real Oviedo player celebrating a goal in the blue home kit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSpQIkvqj2h7BUxBIviX8mB0lCmEBP_JWR-1YsbE-8_JIsjv2LaPgrDv-FrSDsT_ZgBvwvl5oy4cBYnA8_xgLTLIJAxJ8kr0PIQiYKmbM1kXNcLxbLzv_i0nPw3ZQAYWYm6jaDEcEzzc__Vit1QYBkLrwXZPc5LmhcEqTQxxGaKokK9bp5FeVjToafUPSHc-60llWuToCEaxqKRSpKE7ZV3defqS0Y0-HUWj4WsKfJyIjjUi8ncgNSTy69wKnN3Ua6_eYlTlhJNF4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/20 to-transparent"></div>
+<div class="absolute bottom-0 p-8 text-white">
+<span class="px-3 py-1 bg-tertiary text-on-tertiary text-xs font-bold uppercase mb-4 inline-block">Fichajes</span>
+<h3 class="text-3xl font-headline font-black mb-4">Nuevo refuerzo invernal para la defensa azul</h3>
+<p class="text-white/80 max-w-lg mb-6">El club hace oficial la incorporación del central internacional para las próximas tres temporadas.</p>
+<button class="font-bold flex items-center gap-2 text-sm uppercase tracking-widest">Leer más <span class="material-symbols-outlined text-sm">north_east</span></button>
+</div>
+</div>
+<!-- Secondary Column -->
+<div class="md:col-span-5 grid grid-rows-2 gap-6">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-outline-variant/5 flex gap-6 hover:shadow-md transition-shadow group">
+<div class="w-1/3 overflow-hidden rounded-lg shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform editorial-img" data-alt="Real Oviedo first team training at El Requexón facilities" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb5bB2kb5hT3Cu-B8p3LP7Zjid4LIOO8P4fqlO1EmUa3LhidsyGw_1YXUrBABRqgJvSxRbr5SmvJGtxNevrzMFAvdbFOoH8cOYTvdz69hHY4d9rxuLzsIT9nBt100cykebISUlRD_uZKmDVkMmj-4KVl9OusQ8QjAb9zw4BBkmAa6tLbjWJunjSSaFOmhKLKSMu2VjAOQxVhA2e6yHdNj3O8GAROaENvOdDDBRbRXBoWS2abO9C79pCtnWG62wbfyu6dmjlAxV_GQ"/>
+</div>
+<div class="flex flex-col justify-center">
+<span class="text-secondary text-[10px] font-bold uppercase tracking-widest mb-1">Entrenamientos</span>
+<h4 class="font-headline font-bold text-primary text-xl mb-2">Sesión regenerativa en El Requexón</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2">La plantilla volvió hoy al trabajo con el foco puesto en el próximo derbi asturiano.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-outline-variant/5 flex gap-6 hover:shadow-md transition-shadow group">
+<div class="w-1/3 overflow-hidden rounded-lg shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform editorial-img" data-alt="Aerial view of the city of Oviedo with the Cathedral" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC0aP1udp5O93ortLJ3EoKwCbGdHlvgF10LbAFR-WQ5vbMe-lfyo51awfTOUYb6EnLQFEN13g9G4WdySiJuRC99RzQtL1ZbvVvoP7kPT4AWyq3vqiVcunwOTgss5NolPVPYuotEYYglOkvl14woFCnxM4AXErW4bUZaG8S1GMqhfpguHkDk4qCqI5hwVQ2Hdi8TQE1fsSJ-dT6V6Pu4IzsksAqRiOfP-koH_-vZxdNCyCatTvqZ7aBoJ3Su7m5g77ymQm-XuZQA4M"/>
+</div>
+<div class="flex flex-col justify-center">
+<span class="text-secondary text-[10px] font-bold uppercase tracking-widest mb-1">Ciudad</span>
+<h4 class="font-headline font-bold text-primary text-xl mb-2">Oviedo se tiñe de azul para el derbi</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2">Repasamos la previa de un fin de semana histórico para la capital del Principado.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Premium Experience CTA -->
+<section class="py-24 bg-surface-container-low overflow-hidden">
+<div class="max-w-screen-2xl mx-auto px-8 relative">
+<div class="bg-primary rounded-3xl p-12 md:p-24 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10">
+<div class="w-full h-full bg-white rotate-12 translate-x-1/2"></div>
+</div>
+<div class="relative z-10 grid md:grid-cols-2 items-center gap-12">
+<div>
+<h2 class="font-headline text-5xl font-black text-white mb-6">Hazte Socio y Siente el Orgullo</h2>
+<p class="text-on-primary-container text-xl mb-10 leading-relaxed">Únete a la marea azul. Disfruta de beneficios exclusivos, descuentos en tienda y acceso preferente a entradas.</p>
+<div class="flex gap-4">
+<button class="px-8 py-4 bg-tertiary text-on-tertiary font-bold rounded-lg hover:bg-tertiary-container transition-colors">
+                                    Alta de Socio
+                                </button>
+<button class="px-8 py-4 bg-white/10 text-white font-bold rounded-lg border border-white/20 backdrop-blur-sm hover:bg-white/20 transition-colors">
+                                    Renovar Abono
+                                </button>
+</div>
+</div>
+<div class="relative flex justify-center">
+<img class="rounded-2xl shadow-2xl rotate-3 scale-110 w-full max-w-md editorial-img" data-alt="Official Real Oviedo blue jersey detail showing the crest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQXLiUkvGSntvGOTbmaWpl9bmpARGlT7Z1EY1OBwZhodR-uqjAa91AwoZDqo9KNcKXvBPefM9pddnqxG7Zh8LkZ7F2NLTHKAPcpmp1o4nvV3IiGgNRUgcGB7GLtMHS3uHicoAznswWtXGUAtUJN8TrXJa0mzeCBVukVwPZ10lKUAzjz98jgvQsPh8Qwfzvi1aQsH_Qxcg_0aMy2HMNG1HZQqXMKZTosTebtEqOskDAoxpg1dNKdK3PnXkTGWG6qBOomz75Pc1Xo4Q"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full border-t-0 mt-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-8 py-12 max-w-screen-2xl mx-auto">
+<!-- Brand Column -->
+<div class="space-y-6">
+<div class="font-['Manrope'] font-black text-lg text-blue-900 dark:text-blue-50">REAL OVIEDO</div>
+<p class="text-slate-500 dark:text-slate-400 font-['Plus_Jakarta_Sans'] text-sm leading-relaxed max-w-xs">
+                    Orgullo, valor y garra. El equipo de la capital del Principado de Asturias. Más que un club, un sentimiento.
+                </p>
+<div class="flex gap-4">
+<span class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-primary cursor-pointer hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined text-lg">public</span>
+</span>
+<span class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-primary cursor-pointer hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined text-lg">share</span>
+</span>
+<span class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-primary cursor-pointer hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined text-lg">campaign</span>
+</span>
+</div>
+</div>
+<!-- Links Column -->
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<h5 class="font-headline font-bold text-primary dark:text-blue-400 text-sm uppercase tracking-widest">Club</h5>
+<ul class="space-y-2">
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-blue-700 transition-colors" href="#">Historia</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-blue-700 transition-colors" href="#">Instalaciones</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-blue-700 transition-colors" href="#">Cantera</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-blue-700 transition-colors" href="#">Fundación</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="font-headline font-bold text-primary dark:text-blue-400 text-sm uppercase tracking-widest">Legales</h5>
+<ul class="space-y-2">
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-blue-700 transition-colors" href="#">Privacidad</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-blue-700 transition-colors" href="#">Cookies</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-blue-700 transition-colors" href="#">Contacto</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-blue-700 transition-colors" href="#">Patrocinadores</a></li>
+</ul>
+</div>
+</div>
+<!-- Newsletter Column -->
+<div class="space-y-6">
+<h5 class="font-headline font-bold text-primary dark:text-blue-400 text-sm uppercase tracking-widest">Boletín Azul</h5>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Recibe todas las noticias y promociones en tu email.</p>
+<div class="flex">
+<input class="w-full bg-slate-200 dark:bg-slate-800 border-none rounded-l-lg px-4 focus:ring-2 focus:ring-primary outline-none" placeholder="Email" type="email"/>
+<button class="bg-primary text-white px-4 py-2 rounded-r-lg hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-slate-200 dark:border-slate-800 py-6 px-8 max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="text-slate-500 dark:text-slate-400 text-xs">© 2024 Real Oviedo. Todos los derechos reservados.</span>
+<div class="flex gap-6">
+<a class="text-xs font-bold text-slate-400 hover:text-blue-700 transition-colors" href="#">ES</a>
+<a class="text-xs font-bold text-slate-400 hover:text-blue-700 transition-colors" href="#">AST</a>
+<a class="text-xs font-bold text-slate-400 hover:text-blue-700 transition-colors" href="#">EN</a>
+</div>
+</div>
+</footer>
+</body></html>
